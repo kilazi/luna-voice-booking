@@ -1,0 +1,130 @@
+{
+  "normal": {
+    "title": "Normal booking",
+    "voice": "ash",
+    "answers": {
+      "service": [
+        "Hi, I'd like to book an AC tune-up, please."
+      ],
+      "name": [
+        "Daniel Brooks."
+      ],
+      "nameconfirm": [
+        "Yes, that's right."
+      ],
+      "phone": [
+        "It's five one two, five five five, zero one four seven."
+      ],
+      "address": [
+        "Forty-four seventeen Maple Ridge Drive, Austin, Texas."
+      ],
+      "time": [
+        "Thursday morning works best."
+      ],
+      "confirm": [
+        "Yes, please confirm it."
+      ],
+      "yes": [
+        "Yes, that's right."
+      ]
+    }
+  },
+  "corrected-name": {
+    "title": "Corrected name",
+    "voice": "sage",
+    "forceNameCorrection": true,
+    "answers": {
+      "service": [
+        "Hey, I need a drain cleaning. The kitchen sink is backed up."
+      ],
+      "name": [
+        "Catherine Lee."
+      ],
+      "nameconfirm": [
+        "Oh, sorry, wait. It's Kathryn with a K. K, A, T, H, R, Y, N. Kathryn Lee.",
+        "Yes, that's it."
+      ],
+      "phone": [
+        "Seven three seven, five five five, zero one nine two."
+      ],
+      "address": [
+        "Twelve oh five Oak Hollow Lane, Pflugerville, Texas."
+      ],
+      "time": [
+        "Tuesday afternoon, please."
+      ],
+      "confirm": [
+        "Yes, go ahead and confirm."
+      ],
+      "yes": [
+        "Yes, that's correct."
+      ]
+    }
+  },
+  "interruption": {
+    "title": "Interruption (barge-in)",
+    "voice": "ash",
+    "answers": {
+      "service": [
+        "I'd like an electrical safety inspection."
+      ],
+      "name": [
+        "Marcus Hale."
+      ],
+      "nameconfirm": [
+        "Yes, correct."
+      ],
+      "phone": [
+        "Five one two, five five five, zero three three eight."
+      ],
+      "address": [
+        "Nine ten Willow Creek Road, Austin, Texas."
+      ],
+      "time": [
+        "Saturday morning."
+      ],
+      "confirm": [
+        "Yes, confirm it, thanks."
+      ],
+      "yes": [
+        "Yes, that's right."
+      ]
+    },
+    "interrupt": {
+      "on": "confirm",
+      "afterMs": 1800,
+      "clip": "Wait, sorry, can we make it Saturday afternoon instead?"
+    }
+  },
+  "unclear": {
+    "title": "Unclear phrase",
+    "voice": "ash",
+    "answers": {
+      "service": [
+        "Hi, I need someone for an AC tune-up."
+      ],
+      "name": [
+        "Priya Raman."
+      ],
+      "nameconfirm": [
+        "Yes, that's right."
+      ],
+      "phone": [
+        "Five one two, five five five, zero seven seven one."
+      ],
+      "address": [
+        "@garbled:Uh, it's twenty... the one on, mm, Cedar... by the, uh, the place.",
+        "Sorry, bad signal. It's twenty-two oh eight Cedar Lane, Round Rock, Texas."
+      ],
+      "time": [
+        "Friday evening."
+      ],
+      "confirm": [
+        "Yes, please confirm."
+      ],
+      "yes": [
+        "Yes, that's right."
+      ]
+    }
+  }
+}

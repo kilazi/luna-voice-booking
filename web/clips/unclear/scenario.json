@@ -1,0 +1,67 @@
+{
+ "title": "Unclear phrase",
+ "voice": "ash",
+ "answers": {
+  "service": [
+   {
+    "file": "9f97ea0556.mp3",
+    "text": "Hi, I need someone for an AC tune-up.",
+    "garbled": false
+   }
+  ],
+  "name": [
+   {
+    "file": "8141fe63b8.mp3",
+    "text": "Priya Raman.",
+    "garbled": false
+   }
+  ],
+  "nameconfirm": [
+   {
+    "file": "13e4592f2a.mp3",
+    "text": "Yes, that's right.",
+    "garbled": false
+   }
+  ],
+  "phone": [
+   {
+    "file": "2e7e9f37b0.mp3",
+    "text": "Five one two, five five five, zero seven seven one.",
+    "garbled": false
+   }
+  ],
+  "address": [
+   {
+    "file": "206da7bc74.mp3",
+    "text": "Uh, it's twenty... the one on, mm, Cedar... by the, uh, the place.",
+    "garbled": true
+   },
+   {
+    "file": "fd5e507aac.mp3",
+    "text": "Sorry, bad signal. It's twenty-two oh eight Cedar Lane, Round Rock, Texas.",
+    "garbled": false
+   }
+  ],
+  "time": [
+   {
+    "file": "2e1694208c.mp3",
+    "text": "Friday evening.",
+    "garbled": false
+   }
+  ],
+  "confirm": [
+   {
+    "file": "eab646a567.mp3",
+    "text": "Yes, please confirm.",
+    "garbled": false
+   }
+  ],
+  "yes": [
+   {
+    "file": "13e4592f2a.mp3",
+    "text": "Yes, that's right.",
+    "garbled": false
+   }
+  ]
+ }
+}

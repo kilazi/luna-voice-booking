@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luna Voice Booking</title>
+<meta name="description" content="Voice prototype for an Agentplace booking agent on the free Luna model: speech in, speech out, barge-in and per-turn latency.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="call">
+  <header>
+    <div>
+      <div class="eyebrow">Agentplace · Luna model · voice prototype</div>
+      <h1>Ringhand Home Services <span>booking line</span></h1>
+    </div>
+    <div class="status"><span id="state" data-s="off">Not started</span><span id="meter"><i></i></span></div>
+  </header>
+  <section class="services">
+    <div><b>AC tune-up</b><span>60 min · $89</span></div>
+    <div><b>Drain cleaning</b><span>90 min · $149</span></div>
+    <div><b>Electrical safety inspection</b><span>2 h · $199</span></div>
+  </section>
+  <div class="controls">
+    <button id="start" type="button">Start the call</button>
+    <span id="mode"></span>
+    <p id="hint" hidden>Talk normally. Interrupt the agent any time; it stops talking and listens. Headphones help in a loud room.</p>
+  </div>
+  <section id="transcript" aria-live="polite"></section>
+  <section id="stats"></section>
+  <footer><a href="/results/">Test recordings and latency</a> · <a href="https://2ddxoiq0aop6.run.agentplace.io/" target="_blank" rel="noopener">The agent on Agentplace</a> · <a href="https://github.com/kilazi/luna-voice-booking" target="_blank" rel="noopener">Code</a></footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

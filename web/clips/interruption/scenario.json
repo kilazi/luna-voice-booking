@@ -1,0 +1,71 @@
+{
+ "title": "Interruption (barge-in)",
+ "voice": "ash",
+ "answers": {
+  "service": [
+   {
+    "file": "26e16ae0cd.mp3",
+    "text": "I'd like an electrical safety inspection.",
+    "garbled": false
+   }
+  ],
+  "name": [
+   {
+    "file": "802b2d15fa.mp3",
+    "text": "Marcus Hale.",
+    "garbled": false
+   }
+  ],
+  "nameconfirm": [
+   {
+    "file": "3ee119be5c.mp3",
+    "text": "Yes, correct.",
+    "garbled": false
+   }
+  ],
+  "phone": [
+   {
+    "file": "1842cbe562.mp3",
+    "text": "Five one two, five five five, zero three three eight.",
+    "garbled": false
+   }
+  ],
+  "address": [
+   {
+    "file": "05bfd775ed.mp3",
+    "text": "Nine ten Willow Creek Road, Austin, Texas.",
+    "garbled": false
+   }
+  ],
+  "time": [
+   {
+    "file": "3da5d9f9c7.mp3",
+    "text": "Saturday morning.",
+    "garbled": false
+   }
+  ],
+  "confirm": [
+   {
+    "file": "094548a3f6.mp3",
+    "text": "Yes, confirm it, thanks.",
+    "garbled": false
+   }
+  ],
+  "yes": [
+   {
+    "file": "13e4592f2a.mp3",
+    "text": "Yes, that's right.",
+    "garbled": false
+   }
+  ]
+ },
+ "interrupt": {
+  "on": "confirm",
+  "afterMs": 1800,
+  "clip": {
+   "file": "845403050d.mp3",
+   "text": "Wait, sorry, can we make it Saturday afternoon instead?",
+   "garbled": false
+  }
+ }
+}

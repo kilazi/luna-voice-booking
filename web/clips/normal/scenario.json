@@ -1,0 +1,62 @@
+{
+ "title": "Normal booking",
+ "voice": "ash",
+ "answers": {
+  "service": [
+   {
+    "file": "98aeedf55d.mp3",
+    "text": "Hi, I'd like to book an AC tune-up, please.",
+    "garbled": false
+   }
+  ],
+  "name": [
+   {
+    "file": "f97c169180.mp3",
+    "text": "Daniel Brooks.",
+    "garbled": false
+   }
+  ],
+  "nameconfirm": [
+   {
+    "file": "13e4592f2a.mp3",
+    "text": "Yes, that's right.",
+    "garbled": false
+   }
+  ],
+  "phone": [
+   {
+    "file": "e8c08692b5.mp3",
+    "text": "It's five one two, five five five, zero one four seven.",
+    "garbled": false
+   }
+  ],
+  "address": [
+   {
+    "file": "ff1eba7d51.mp3",
+    "text": "Forty-four seventeen Maple Ridge Drive, Austin, Texas.",
+    "garbled": false
+   }
+  ],
+  "time": [
+   {
+    "file": "6a1f6e5c25.mp3",
+    "text": "Thursday morning works best.",
+    "garbled": false
+   }
+  ],
+  "confirm": [
+   {
+    "file": "f169b9e407.mp3",
+    "text": "Yes, please confirm it.",
+    "garbled": false
+   }
+  ],
+  "yes": [
+   {
+    "file": "13e4592f2a.mp3",
+    "text": "Yes, that's right.",
+    "garbled": false
+   }
+  ]
+ }
+}
