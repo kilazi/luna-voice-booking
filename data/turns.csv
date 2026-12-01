@@ -1,0 +1,54 @@
+run,stt_mode,tts_mode,turn,greeting,held_and_merged,end_of_speech_to_first_audio_ms,endpoint_ms,stt_ms,agent_ms,tts_first_audio_ms,stt_confidence,caller_transcript,agent_reply
+corrected-name-after,ctx,stream,2,False,False,4241,613,536,2126,866,1,"Hey, I need a drain cleaning. The kitchen sink is backed up.","I can help with a Test booking for drain cleaning, which is $149 and takes 90 minutes; no real appointment or payment will be made. What’s your full name?"
+corrected-name-after,ctx,stream,3,False,False,4239,660,617,2442,383,0.852,Catherine Li.,"I have Catherine Li: C-A-T-H-E-R-I-N-E, L-I. Is that spelling correct?"
+corrected-name-after,ctx,stream,4,False,True,,663,1535,,,0.951,"Oh, sorry, wait, it's Catherine with a K.",
+corrected-name-after,ctx,stream,5,False,False,4644,708,630,2620,609,0.974,"Oh, sorry, wait, it's Catherine with a K. K-A-T-H-R-Y-N, Kathryn Lee.","Thanks for the correction. I have Kathryn Lee: K-A-T-H-R-Y-N, L-E-E. Is that spelling correct?"
+corrected-name-after,ctx,stream,6,False,False,5405,676,596,3474,623,0.985,"Yes, that's it.","Thanks, Kathryn. What phone number should I use for the Test booking?"
+corrected-name-after,ctx,stream,7,False,False,4065,716,510,2254,507,1,737-555-0192,Thank you. What’s the service address?
+corrected-name-after,ctx,stream,8,False,False,3182,667,489,1197,772,1,"1205 Oak Hollow Lane, Pflugerville, Texas.","What preferred day, Monday through Saturday, would work for you?"
+corrected-name-after,ctx,stream,9,False,False,3799,698,465,1717,902,1,"Tuesday afternoon, please.","I have Tuesday afternoon, 12 PM to 4 PM. To recap your Test booking: Kathryn Lee, 737-555-0192, 1205 Oak Hollow Lane, Pflugerville, Texas, drain cleaning for $149 and 90 minutes, preferred Tuesday afternoon, 12 PM to 4 PM. Shall I confirm?"
+corrected-name-after,ctx,stream,10,False,False,3396,700,451,1749,468,1,"Yes, go ahead and confirm.","Your Test booking is confirmed, reference RH-4827. No real appointment or payment was created."
+interruption-after,ctx,stream,2,False,False,3799,607,691,1650,666,1,I'd like an electrical safety inspection.,"I’ve noted the Test booking for an electrical safety inspection, which takes 2 hours and costs $199; no real appointment or payment will be made. What’s your full name?"
+interruption-after,ctx,stream,3,False,False,4267,732,645,2206,602,0.981,Marcus Hale.,"I have Marcus Hale: M-A-R-C-U-S, H-A-L-E. Is that spelling correct?"
+interruption-after,ctx,stream,4,False,False,3918,662,683,1474,817,1,"Yes, correct.","Thanks, Marcus. What phone number should I include for this Test booking?"
+interruption-after,ctx,stream,5,False,False,4026,706,793,1807,602,1,512-555-0338,What service address should I include?
+interruption-after,ctx,stream,6,False,False,3959,716,747,1550,862,1,"910 Willow Creek Road, Austin, Texas.",Which day Monday through Saturday would you prefer?
+interruption-after,ctx,stream,7,False,False,4799,694,428,2894,628,1,Saturday morning.,"Your Test booking details are Marcus Hale, phone 512-555-0338, at 910 Willow Creek Road, Austin, Texas, for an electrical safety inspection ($199, 2 hours), preferred Saturday morning, 8 AM to 12 PM. Shall I confirm?"
+interruption-after,ctx,stream,8,False,False,4479,687,725,1619,1365,1,"Wait, sorry, can we make it Saturday afternoon instead?","Of course, I’ve changed the preferred window to Saturday afternoon, 12 PM to 4 PM. Your Test booking is for Marcus Hale, phone 512-555-0338, at 910 Willow Creek Road, Austin, Texas, for an electrical safety inspection ($199, 2 hours). Shall I confirm?"
+interruption-after,ctx,stream,9,False,False,3525,675,524,1616,670,1,"Yes, confirm it. Thanks.","Your Test booking is confirmed, reference RH-4827. No real appointment or payment was created."
+normal-after,ctx,stream,2,False,False,3915,697,780,1637,507,1,"Hi, I'd like to book an AC tune-up, please.","Certainly, an AC tune-up is 60 minutes and costs $89. What’s your full name?"
+normal-after,ctx,stream,3,False,False,3437,708,436,1684,563,0.957,Daniel Brooks.,"I have Daniel Brooks: D-A-N-I-E-L, B-R-O-O-K-S. Is that correct?"
+normal-after,ctx,stream,4,False,False,4177,775,653,1497,856,1,"Yes, that's right.","Thanks, Daniel. What phone number should I use for the Test booking?"
+normal-after,ctx,stream,5,False,False,3373,723,711,1165,523,1,It's 512-555-0147.,Got it. What’s the service address?
+normal-after,ctx,stream,6,False,False,3675,676,730,1477,674,1,"4417 Maple Ridge Drive, Austin, Texas.","Thank you. Which preferred day, Monday through Saturday, would you like?"
+normal-after,ctx,stream,7,False,False,3959,657,790,1760,637,1,Thursday morning works best.,"For your Test booking: Daniel Brooks, phone 512-555-0147, at 4417 Maple Ridge Drive, Austin, Texas; AC tune-up, 60 minutes, $89; Thursday, morning (8 AM to 12 PM). Shall I confirm?"
+normal-after,ctx,stream,8,False,False,3718,717,778,1481,516,1,"Yes, please confirm it.","Your Test booking is confirmed, reference RH-4827. No real appointment or payment was created."
+normal-before,plain,stream,2,False,False,5295,717,1109,2659,723,1,"Hi, I'd like to book an AC tune-up, please.","For this Test booking, an AC tune-up is 60 minutes and $89. What’s your full name?"
+normal-before,plain,stream,3,False,False,5861,721,779,3631,487,0.977,丹尼尔·布鲁克斯,我无法从这段中文写法确认姓名的确切字母拼写。请用您希望登记的字母拼写全名，好吗？
+normal-before,plain,stream,4,False,False,3466,711,483,1527,574,1,"Yes, that's right.",我还需要确认您希望登记的姓名字母拼写。请逐个字母拼写您的全名，好吗？
+normal-before,plain,stream,5,False,False,4211,661,704,1738,1067,1,"Yes, that's right.",抱歉，我还无法确认姓名的字母拼写。请直接用英文字母逐个拼出您的全名，可以吗？
+normal-before,plain,stream,6,False,False,5415,702,726,3294,639,1,"Yes, that's right.",“是的”还没有提供姓名拼写。请把全名的字母发给我，例如逐个输入姓名中的字母。
+normal-before,plain,stream,7,False,False,4620,659,767,2393,756,1,"Yes, that's right.",我不能只凭“是的”确定您要登记的姓名拼写。请用英文字母写出全名，或逐个说出字母，好吗？
+normal-before,plain,stream,8,False,False,5358,628,1348,2742,509,1,"Yes, that's right.",我仍未收到姓名的字母拼写。请直接输入您希望登记的全名（用英文字母）。
+normal-before,plain,stream,9,False,False,3904,673,600,1923,571,1,"Yes, that's right.",我暂时无法继续，因为还没有确认姓名的字母拼写。准备好后，请直接发来您希望登记的英文全名。
+normal-before,plain,stream,10,False,False,3386,502,598,1745,503,1,"Yes, that's right.",我还不能确认姓名拼写；请直接输入您希望登记的英文全名。
+normal-before,plain,stream,11,False,False,5306,688,702,2659,1132,1,"Yes, that's right.",我目前无法继续这项 Test booking，因为姓名拼写仍未确认。请准备好后发来您希望登记的英文全名。
+normal-before,plain,stream,12,False,False,5069,702,1379,1883,1064,1,"Yes, that's right.",我理解您在确认，但“是的”没有给出姓名字母。请发送您希望登记的英文全名后，我才能继续。
+normal-before,plain,stream,13,False,False,3924,687,571,1868,774,1,"Yes, that's right.",我还没有收到姓名的字母拼写，因此暂时无法继续。
+normal-before,plain,stream,14,False,False,2870,744,617,806,604,1,"Yes, that's right.",我还没有收到姓名的字母拼写，因此暂时无法继续。
+normal-ttsfile,ctx,file,2,False,False,6882,708,718,2469,2686,1,"Hi, I'd like to book an AC tune-up, please.","Sure, we can do a test booking for an AC tune-up, which is 60 minutes and $89; no real appointment or payment will be made. What’s your full name?"
+normal-ttsfile,ctx,file,3,False,False,5545,655,667,2375,1773,1,Daniel Brooks,"I have Daniel Brooks: D-A-N-I-E-L, B-R-O-O-K-S. Is that correct?"
+normal-ttsfile,ctx,file,4,False,False,4678,707,516,1856,1374,1,"Yes, that's right.","Thanks, Daniel. What’s the best phone number for the test booking?"
+normal-ttsfile,ctx,file,5,False,False,4666,767,766,1695,1284,1,It's 512-555-0147.,Thanks. What’s the service address?
+normal-ttsfile,ctx,file,6,False,False,4998,679,836,2123,1186,1,"4417 Maple Ridge Drive, Austin, Texas.",What day Monday through Saturday would you prefer?
+normal-ttsfile,ctx,file,7,False,False,7957,701,469,1903,4858,1,Thursday morning works best.,"For this test booking: Daniel Brooks, 512-555-0147, 4417 Maple Ridge Drive, Austin, Texas; AC tune-up, $89, 60 minutes; preferred day Thursday, morning (8 AM to 12 PM). No real appointment or payment will be made. Shall I confirm?"
+normal-ttsfile,ctx,file,8,False,False,5772,716,800,1738,2331,1,"Yes, please confirm it.",Your test booking is confirmed. Reference: RH-4827. No real appointment or payment was created.
+unclear-after,ctx,stream,2,False,False,3670,725,508,1508,818,1,"Hi, I need someone for an AC tune-up.","Sure, the Test booking is for an AC tune-up, 60 minutes, $89. What’s your full name?"
+unclear-after,ctx,stream,3,False,False,3819,721,481,1903,556,0.827,Priya Raman.,"I have Priya Raman, spelled P-R-I-Y-A, R-A-M-A-N. Is that correct?"
+unclear-after,ctx,stream,4,False,False,3406,701,527,1583,485,1,"Yes, that's right.","Thanks, Priya. What phone number should I put on the Test booking?"
+unclear-after,ctx,stream,5,False,False,3535,812,706,1409,470,1,512-555-0771,Got it. What’s the service address?
+unclear-after,ctx,stream,6,False,False,3425,709,555,1529,534,0.884,It's Honey Loop on Cedar by the place.,"I couldn’t make out the full service address from that. Could you repeat the street address, including the house or unit number and city?"
+unclear-after,ctx,stream,7,False,True,,703,889,,,1,"Sorry, bad signal.",
+unclear-after,ctx,stream,8,False,False,4168,702,657,2016,697,1,"Sorry, bad signal. It's 2208 Cedar Lane, Round Rock, Texas.","Thanks, I have 2208 Cedar Lane, Round Rock, Texas. Which preferred day, Monday through Saturday, would you like?"
+unclear-after,ctx,stream,9,False,False,3271,741,473,1576,470,1,Friday evening.,"Please confirm this Test booking: Priya Raman, 512-555-0771, 2208 Cedar Lane, Round Rock, Texas; AC tune-up, 60 minutes, $89; Friday evening, 4 PM to 7 PM. Shall I confirm?"
+unclear-after,ctx,stream,10,False,False,3461,702,499,1521,719,1,"Yes, please confirm.","Your Test booking is confirmed, reference RH-4826. No real appointment or payment was created."

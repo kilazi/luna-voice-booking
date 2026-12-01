@@ -1,0 +1,305 @@
+{
+ "turns": [
+  {
+   "id": 2,
+   "text": "Hi, I'd like to book an AC tune-up, please.",
+   "reply": "For this Test booking, an AC tune-up is 60 minutes and $89. What’s your full name?",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 717,
+   "stt": 1109,
+   "agent": 2659,
+   "tts": 723,
+   "total": 5295,
+   "conf": 1,
+   "minConf": 1
+  },
+  {
+   "id": 3,
+   "text": "丹尼尔·布鲁克斯",
+   "reply": "我无法从这段中文写法确认姓名的确切字母拼写。请用您希望登记的字母拼写全名，好吗？",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 721,
+   "stt": 779,
+   "agent": 3631,
+   "tts": 487,
+   "total": 5861,
+   "conf": 0.977,
+   "minConf": 0.814
+  },
+  {
+   "id": 4,
+   "text": "Yes, that's right.",
+   "reply": "我还需要确认您希望登记的姓名字母拼写。请逐个字母拼写您的全名，好吗？",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 711,
+   "stt": 483,
+   "agent": 1527,
+   "tts": 574,
+   "total": 3466,
+   "conf": 1,
+   "minConf": 1
+  },
+  {
+   "id": 5,
+   "text": "Yes, that's right.",
+   "reply": "抱歉，我还无法确认姓名的字母拼写。请直接用英文字母逐个拼出您的全名，可以吗？",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 661,
+   "stt": 704,
+   "agent": 1738,
+   "tts": 1067,
+   "total": 4211,
+   "conf": 1,
+   "minConf": 1
+  },
+  {
+   "id": 6,
+   "text": "Yes, that's right.",
+   "reply": "“是的”还没有提供姓名拼写。请把全名的字母发给我，例如逐个输入姓名中的字母。",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 702,
+   "stt": 726,
+   "agent": 3294,
+   "tts": 639,
+   "total": 5415,
+   "conf": 1,
+   "minConf": 1
+  },
+  {
+   "id": 7,
+   "text": "Yes, that's right.",
+   "reply": "我不能只凭“是的”确定您要登记的姓名拼写。请用英文字母写出全名，或逐个说出字母，好吗？",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 659,
+   "stt": 767,
+   "agent": 2393,
+   "tts": 756,
+   "total": 4620,
+   "conf": 1,
+   "minConf": 1
+  },
+  {
+   "id": 8,
+   "text": "Yes, that's right.",
+   "reply": "我仍未收到姓名的字母拼写。请直接输入您希望登记的全名（用英文字母）。",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 628,
+   "stt": 1348,
+   "agent": 2742,
+   "tts": 509,
+   "total": 5358,
+   "conf": 1,
+   "minConf": 1
+  },
+  {
+   "id": 9,
+   "text": "Yes, that's right.",
+   "reply": "我暂时无法继续，因为还没有确认姓名的字母拼写。准备好后，请直接发来您希望登记的英文全名。",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 673,
+   "stt": 600,
+   "agent": 1923,
+   "tts": 571,
+   "total": 3904,
+   "conf": 1,
+   "minConf": 1
+  },
+  {
+   "id": 10,
+   "text": "Yes, that's right.",
+   "reply": "我还不能确认姓名拼写；请直接输入您希望登记的英文全名。",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 502,
+   "stt": 598,
+   "agent": 1745,
+   "tts": 503,
+   "total": 3386,
+   "conf": 1,
+   "minConf": 1
+  },
+  {
+   "id": 11,
+   "text": "Yes, that's right.",
+   "reply": "我目前无法继续这项 Test booking，因为姓名拼写仍未确认。请准备好后发来您希望登记的英文全名。",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 688,
+   "stt": 702,
+   "agent": 2659,
+   "tts": 1132,
+   "total": 5306,
+   "conf": 1,
+   "minConf": 1
+  },
+  {
+   "id": 12,
+   "text": "Yes, that's right.",
+   "reply": "我理解您在确认，但“是的”没有给出姓名字母。请发送您希望登记的英文全名后，我才能继续。",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 702,
+   "stt": 1379,
+   "agent": 1883,
+   "tts": 1064,
+   "total": 5069,
+   "conf": 1,
+   "minConf": 1
+  },
+  {
+   "id": 13,
+   "text": "Yes, that's right.",
+   "reply": "我还没有收到姓名的字母拼写，因此暂时无法继续。",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 687,
+   "stt": 571,
+   "agent": 1868,
+   "tts": 774,
+   "total": 3924,
+   "conf": 1,
+   "minConf": 1
+  },
+  {
+   "id": 14,
+   "text": "Yes, that's right.",
+   "reply": "我还没有收到姓名的字母拼写，因此暂时无法继续。",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 744,
+   "stt": 617,
+   "agent": 806,
+   "tts": 604,
+   "total": 2870,
+   "conf": 1,
+   "minConf": 1
+  }
+ ],
+ "events": [
+  {
+   "type": "caller",
+   "slot": "service",
+   "file": "98aeedf55d.mp3",
+   "script": "Hi, I'd like to book an AC tune-up, please.",
+   "t": 22974.700000286102
+  },
+  {
+   "type": "caller",
+   "slot": "name",
+   "file": "f97c169180.mp3",
+   "script": "Daniel Brooks.",
+   "t": 41764.40000009537
+  },
+  {
+   "type": "caller",
+   "slot": "yes",
+   "file": "13e4592f2a.mp3",
+   "script": "Yes, that's right.",
+   "t": 62336.90000009537
+  },
+  {
+   "type": "caller",
+   "slot": "yes",
+   "file": "13e4592f2a.mp3",
+   "script": "Yes, that's right.",
+   "t": 77947
+  },
+  {
+   "type": "caller",
+   "slot": "yes",
+   "file": "13e4592f2a.mp3",
+   "script": "Yes, that's right.",
+   "t": 95077.10000038147
+  },
+  {
+   "type": "caller",
+   "slot": "yes",
+   "file": "13e4592f2a.mp3",
+   "script": "Yes, that's right.",
+   "t": 114659.2000002861
+  },
+  {
+   "type": "caller",
+   "slot": "yes",
+   "file": "13e4592f2a.mp3",
+   "script": "Yes, that's right.",
+   "t": 135323.30000019073
+  },
+  {
+   "type": "caller",
+   "slot": "yes",
+   "file": "13e4592f2a.mp3",
+   "script": "Yes, that's right.",
+   "t": 152367.7000002861
+  },
+  {
+   "type": "caller",
+   "slot": "yes",
+   "file": "13e4592f2a.mp3",
+   "script": "Yes, that's right.",
+   "t": 170578.40000009537
+  },
+  {
+   "type": "caller",
+   "slot": "yes",
+   "file": "13e4592f2a.mp3",
+   "script": "Yes, that's right.",
+   "t": 183200
+  },
+  {
+   "type": "caller",
+   "slot": "yes",
+   "file": "13e4592f2a.mp3",
+   "script": "Yes, that's right.",
+   "t": 203107.60000038147
+  },
+  {
+   "type": "caller",
+   "slot": "yes",
+   "file": "13e4592f2a.mp3",
+   "script": "Yes, that's right.",
+   "t": 221523.5
+  },
+  {
+   "type": "caller",
+   "slot": "yes",
+   "file": "13e4592f2a.mp3",
+   "script": "Yes, that's right.",
+   "t": 235656
+  }
+ ],
+ "cfg": {
+  "sttMode": "plain",
+  "ttsMode": "stream",
+  "endpointMs": 700,
+  "bargeMs": 200,
+  "prerollMs": 300,
+  "test": "normal"
+ },
+ "wall_s": 268.7,
+ "sync": {
+  "flash_on": 4.0,
+  "beep_on": 0.5469166666666667
+ }
+}

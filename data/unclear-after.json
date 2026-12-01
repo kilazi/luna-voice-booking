@@ -1,0 +1,210 @@
+{
+ "turns": [
+  {
+   "id": 2,
+   "text": "Hi, I need someone for an AC tune-up.",
+   "reply": "Sure, the Test booking is for an AC tune-up, 60 minutes, $89. What’s your full name?",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 725,
+   "stt": 508,
+   "agent": 1508,
+   "tts": 818,
+   "total": 3670,
+   "conf": 1,
+   "minConf": 1
+  },
+  {
+   "id": 3,
+   "text": "Priya Raman.",
+   "reply": "I have Priya Raman, spelled P-R-I-Y-A, R-A-M-A-N. Is that correct?",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 721,
+   "stt": 481,
+   "agent": 1903,
+   "tts": 556,
+   "total": 3819,
+   "conf": 0.827,
+   "minConf": 0.555
+  },
+  {
+   "id": 4,
+   "text": "Yes, that's right.",
+   "reply": "Thanks, Priya. What phone number should I put on the Test booking?",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 701,
+   "stt": 527,
+   "agent": 1583,
+   "tts": 485,
+   "total": 3406,
+   "conf": 1,
+   "minConf": 1
+  },
+  {
+   "id": 5,
+   "text": "512-555-0771",
+   "reply": "Got it. What’s the service address?",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 812,
+   "stt": 706,
+   "agent": 1409,
+   "tts": 470,
+   "total": 3535,
+   "conf": 1,
+   "minConf": 1
+  },
+  {
+   "id": 6,
+   "text": "It's Honey Loop on Cedar by the place.",
+   "reply": "I couldn’t make out the full service address from that. Could you repeat the street address, including the house or unit number and city?",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 709,
+   "stt": 555,
+   "agent": 1529,
+   "tts": 534,
+   "total": 3425,
+   "conf": 0.884,
+   "minConf": 0.565
+  },
+  {
+   "id": 7,
+   "text": "Sorry, bad signal.",
+   "reply": null,
+   "greeting": false,
+   "local": false,
+   "superseded": true,
+   "endpoint": 703,
+   "stt": 889,
+   "agent": null,
+   "tts": null,
+   "total": null,
+   "conf": 1,
+   "minConf": 1
+  },
+  {
+   "id": 8,
+   "text": "Sorry, bad signal. It's 2208 Cedar Lane, Round Rock, Texas.",
+   "reply": "Thanks, I have 2208 Cedar Lane, Round Rock, Texas. Which preferred day, Monday through Saturday, would you like?",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 702,
+   "stt": 657,
+   "agent": 2016,
+   "tts": 697,
+   "total": 4168,
+   "conf": 1,
+   "minConf": 0.999
+  },
+  {
+   "id": 9,
+   "text": "Friday evening.",
+   "reply": "Please confirm this Test booking: Priya Raman, 512-555-0771, 2208 Cedar Lane, Round Rock, Texas; AC tune-up, 60 minutes, $89; Friday evening, 4 PM to 7 PM. Shall I confirm?",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 741,
+   "stt": 473,
+   "agent": 1576,
+   "tts": 470,
+   "total": 3271,
+   "conf": 1,
+   "minConf": 1
+  },
+  {
+   "id": 10,
+   "text": "Yes, please confirm.",
+   "reply": "Your Test booking is confirmed, reference RH-4826. No real appointment or payment was created.",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 702,
+   "stt": 499,
+   "agent": 1521,
+   "tts": 719,
+   "total": 3461,
+   "conf": 1,
+   "minConf": 1
+  }
+ ],
+ "events": [
+  {
+   "type": "caller",
+   "slot": "service",
+   "file": "9f97ea0556.mp3",
+   "script": "Hi, I need someone for an AC tune-up.",
+   "t": 23417.299999713898
+  },
+  {
+   "type": "caller",
+   "slot": "name",
+   "file": "8141fe63b8.mp3",
+   "script": "Priya Raman.",
+   "t": 38675.699999809265
+  },
+  {
+   "type": "caller",
+   "slot": "nameconfirm",
+   "file": "13e4592f2a.mp3",
+   "script": "Yes, that's right.",
+   "t": 52784.89999961853
+  },
+  {
+   "type": "caller",
+   "slot": "phone",
+   "file": "2e7e9f37b0.mp3",
+   "script": "Five one two, five five five, zero seven seven one.",
+   "t": 64381.89999961853
+  },
+  {
+   "type": "caller",
+   "slot": "address",
+   "file": "206da7bc74.mp3",
+   "script": "Uh, it's twenty... the one on, mm, Cedar... by the, uh, the place.",
+   "t": 77114
+  },
+  {
+   "type": "caller",
+   "slot": "address",
+   "file": "fd5e507aac.mp3",
+   "script": "Sorry, bad signal. It's twenty-two oh eight Cedar Lane, Round Rock, Texas.",
+   "t": 97833
+  },
+  {
+   "type": "caller",
+   "slot": "time",
+   "file": "2e1694208c.mp3",
+   "script": "Friday evening.",
+   "t": 119473.69999980927
+  },
+  {
+   "type": "caller",
+   "slot": "confirm",
+   "file": "eab646a567.mp3",
+   "script": "Yes, please confirm.",
+   "t": 143679.39999961853
+  }
+ ],
+ "cfg": {
+  "sttMode": "ctx",
+  "ttsMode": "stream",
+  "endpointMs": 700,
+  "bargeMs": 200,
+  "prerollMs": 300,
+  "test": "unclear"
+ },
+ "wall_s": 163.8,
+ "sync": {
+  "flash_on": 3.0,
+  "beep_on": 0.5161458333333333
+ }
+}

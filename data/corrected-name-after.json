@@ -1,0 +1,210 @@
+{
+ "turns": [
+  {
+   "id": 2,
+   "text": "Hey, I need a drain cleaning. The kitchen sink is backed up.",
+   "reply": "I can help with a Test booking for drain cleaning, which is $149 and takes 90 minutes; no real appointment or payment will be made. What’s your full name?",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 613,
+   "stt": 536,
+   "agent": 2126,
+   "tts": 866,
+   "total": 4241,
+   "conf": 1,
+   "minConf": 1
+  },
+  {
+   "id": 3,
+   "text": "Catherine Li.",
+   "reply": "I have Catherine Li: C-A-T-H-E-R-I-N-E, L-I. Is that spelling correct?",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 660,
+   "stt": 617,
+   "agent": 2442,
+   "tts": 383,
+   "total": 4239,
+   "conf": 0.852,
+   "minConf": 0.438
+  },
+  {
+   "id": 4,
+   "text": "Oh, sorry, wait, it's Catherine with a K.",
+   "reply": null,
+   "greeting": false,
+   "local": false,
+   "superseded": true,
+   "endpoint": 663,
+   "stt": 1535,
+   "agent": null,
+   "tts": null,
+   "total": null,
+   "conf": 0.951,
+   "minConf": 0.418
+  },
+  {
+   "id": 5,
+   "text": "Oh, sorry, wait, it's Catherine with a K. K-A-T-H-R-Y-N, Kathryn Lee.",
+   "reply": "Thanks for the correction. I have Kathryn Lee: K-A-T-H-R-Y-N, L-E-E. Is that spelling correct?",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 708,
+   "stt": 630,
+   "agent": 2620,
+   "tts": 609,
+   "total": 4644,
+   "conf": 0.974,
+   "minConf": 0.752
+  },
+  {
+   "id": 6,
+   "text": "Yes, that's it.",
+   "reply": "Thanks, Kathryn. What phone number should I use for the Test booking?",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 676,
+   "stt": 596,
+   "agent": 3474,
+   "tts": 623,
+   "total": 5405,
+   "conf": 0.985,
+   "minConf": 0.924
+  },
+  {
+   "id": 7,
+   "text": "737-555-0192",
+   "reply": "Thank you. What’s the service address?",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 716,
+   "stt": 510,
+   "agent": 2254,
+   "tts": 507,
+   "total": 4065,
+   "conf": 1,
+   "minConf": 1
+  },
+  {
+   "id": 8,
+   "text": "1205 Oak Hollow Lane, Pflugerville, Texas.",
+   "reply": "What preferred day, Monday through Saturday, would work for you?",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 667,
+   "stt": 489,
+   "agent": 1197,
+   "tts": 772,
+   "total": 3182,
+   "conf": 1,
+   "minConf": 0.997
+  },
+  {
+   "id": 9,
+   "text": "Tuesday afternoon, please.",
+   "reply": "I have Tuesday afternoon, 12 PM to 4 PM. To recap your Test booking: Kathryn Lee, 737-555-0192, 1205 Oak Hollow Lane, Pflugerville, Texas, drain cleaning for $149 and 90 minutes, preferred Tuesday afternoon, 12 PM to 4 PM. Shall I confirm?",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 698,
+   "stt": 465,
+   "agent": 1717,
+   "tts": 902,
+   "total": 3799,
+   "conf": 1,
+   "minConf": 1
+  },
+  {
+   "id": 10,
+   "text": "Yes, go ahead and confirm.",
+   "reply": "Your Test booking is confirmed, reference RH-4827. No real appointment or payment was created.",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 700,
+   "stt": 451,
+   "agent": 1749,
+   "tts": 468,
+   "total": 3396,
+   "conf": 1,
+   "minConf": 1
+  }
+ ],
+ "events": [
+  {
+   "type": "caller",
+   "slot": "service",
+   "file": "ee7f4a6e6f.mp3",
+   "script": "Hey, I need a drain cleaning. The kitchen sink is backed up.",
+   "t": 16718.89999961853
+  },
+  {
+   "type": "caller",
+   "slot": "name",
+   "file": "2d6b59e308.mp3",
+   "script": "Catherine Lee.",
+   "t": 38409.699999809265
+  },
+  {
+   "type": "caller",
+   "slot": "nameconfirm",
+   "file": "1525023c9d.mp3",
+   "script": "Oh, sorry, wait. It's Kathryn with a K. K, A, T, H, R, Y, N. Kathryn Lee.",
+   "t": 52792
+  },
+  {
+   "type": "caller",
+   "slot": "nameconfirm",
+   "file": "4994b17b9d.mp3",
+   "script": "Yes, that's it.",
+   "t": 76674.2999997139
+  },
+  {
+   "type": "caller",
+   "slot": "phone",
+   "file": "7aceb692c8.mp3",
+   "script": "Seven three seven, five five five, zero one nine two.",
+   "t": 90169.09999990463
+  },
+  {
+   "type": "caller",
+   "slot": "address",
+   "file": "f0a24b0cec.mp3",
+   "script": "Twelve oh five Oak Hollow Lane, Pflugerville, Texas.",
+   "t": 103193.2999997139
+  },
+  {
+   "type": "caller",
+   "slot": "time",
+   "file": "1718736980.mp3",
+   "script": "Tuesday afternoon, please.",
+   "t": 116652
+  },
+  {
+   "type": "caller",
+   "slot": "confirm",
+   "file": "87ad9cb8ea.mp3",
+   "script": "Yes, go ahead and confirm.",
+   "t": 149160.89999961853
+  }
+ ],
+ "cfg": {
+  "sttMode": "ctx",
+  "ttsMode": "stream",
+  "endpointMs": 700,
+  "bargeMs": 200,
+  "prerollMs": 300,
+  "test": "corrected-name"
+ },
+ "wall_s": 169.3,
+ "sync": {
+  "flash_on": 2.52,
+  "beep_on": 0.527125
+ }
+}

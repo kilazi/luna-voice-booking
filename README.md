@@ -8,6 +8,8 @@ A browser voice front end for an [Agentplace](https://agentplace.io) booking age
 
 The agent is a receptionist for a small home-services company. It books one of three services (AC tune-up, 60 min, $89; drain cleaning, 90 min, $149; electrical safety inspection, 2 h, $199). It collects the name, phone, address, service, and day and time window, spells the name back, reads the whole booking back, and confirms with a reference. Unclear input gets a request to repeat; it never guesses.
 
+The booking reference is built by the agent from the confirmed booking, not made up: `RH-` + the last 4 digits of the phone + the first three letters of the day, e.g. 512-555-0147 on Thursday gives `RH-0147-THU`. (The recordings were made before this rule was added and still show the agent's earlier random-looking `RH-48xx` numbers.)
+
 ## How it works
 
 ```
@@ -19,8 +21,9 @@ mic ─► AudioWorklet (20 ms frames) ─► VAD + endpointing ─► POST /api
 
 - `web/app.js`: VAD, endpointing (700 ms of silence), barge-in, turn pipeline, streamed PCM playback, per-turn latency and the stats table.
 - `web/capture-worklet.js`: mic samples into 20 ms frames.
-- `server/app.py`: static files plus three thin routes. It talks to the published agent over its MCP endpoint (`https://<agent>.run.agentplace.io/mcp`, tool `askAgent`, one `sessionId` per call) and strips internal tool output that sometimes leaks into the reply text.
+- `server/app.py`: static files plus three thin routes, each rate-limited per IP (default 30 agent turns, 60 STT and 60 TTS calls per 10 minutes; `RATE_AGENT`, `RATE_STT`, `RATE_TTS`, `RATE_EXEMPT` to change it). It talks to the published agent over its MCP endpoint (`https://<agent>.run.agentplace.io/mcp`, tool `askAgent`, one `sessionId` per call) and strips internal tool output that sometimes leaks into the reply text.
 - `web/caller.js` + `web/clips/`: the simulated caller for the recorded tests. It listens to what the agent asks and plays the matching pre-recorded answer (OpenAI TTS, different voice) into the same pipeline a microphone feeds.
+- `data/`: the raw per-turn timings, transcripts and the name trial behind every number below (JSON + CSV).
 - `tests/`: scenario runner (headless Chromium, records video and the page's own audio, syncs them on a flash and a beep), the name STT trial, and the results page builder.
 
 ## Run it
@@ -70,11 +73,13 @@ When the agent asks "What's your full name?" and the caller says only the name, 
 
 Fix: send the agent's last question to STT as a context prompt, and if a transcript still contains a non-Latin script, ask the caller to repeat instead of passing it to the agent.
 
-| | Before (plain STT) | After (question as context + script guard) |
+| | Before (plain STT) | After (agent's question as STT context prompt) |
 |---|---|---|
 | Bare names returned in a non-Latin script (12 names × 2 voices × 5 tries) | 47 / 120 (39%) | 0 / 120 |
 | STT time, median / p90 | 421 / 592 ms | 359 / 475 ms |
 | Normal booking, recorded | agent switches to Chinese, no booking | booking confirmed |
+
+The trial measures the context prompt alone; the non-Latin guard in the app is an extra backstop. The metric is script only: spelling variants (Rahman/Raman, Wei Zhang heard as Wei John) are normal ear ambiguity, which the agent's spell-back and the caller's correction handle (see the corrected-name test). Raw results: `data/name_trial.json`.
 
 Also measured: streaming the TTS as PCM instead of waiting for the whole file took the normal booking from 5.55 s to 3.72 s median end of speech → first audio (TTS stage 1.77 s → 0.56 s; on the long read-back 4.86 s → 0.64 s).
 
@@ -82,6 +87,6 @@ Also measured: streaming the TTS as PCM instead of waiting for the whole file to
 
 - The published agent's MCP `askAgent` sometimes appends internal tool output to the reply, for example `[Tool Result: persistToMemoryBank] Visitor context update requested...`. A voice client would read it aloud, so the server strips it.
 - A caller who pauses mid-correction ("it's Kathryn with a K ... K, A, T, H, R, Y, N") is split into two turns by a 700 ms endpoint. The prototype holds the first half and merges it with the next utterance instead of answering the fragment.
-- The agent turn is the biggest remaining cost and arrives in one piece. Agentplace's own web chat streams tokens over a WebSocket; a streaming endpoint for published agents would let TTS start on the first sentence.
+- The agent turn is the biggest remaining cost (median 1.64 s) and arrives in one piece. Agentplace's own web chat streams tokens over a WebSocket; a streaming endpoint for published agents would let TTS start on the first sentence.
 
 Recorded runs used a shared 6-core VPS for the headless browser, so the numbers include some client-side noise.

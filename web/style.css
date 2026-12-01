@@ -55,3 +55,8 @@ footer a { color: var(--accent); }
   #stats { grid-column: 2; align-self: start; }
   #stats table { margin-top: 0; }
 }
+#howto { margin: auto 0; padding: 8px 6px; color: var(--ink); max-width: 620px; }
+#howto h2 { font-size: 18px; margin: 0 0 8px; }
+#howto ol { margin: 0 0 10px; padding-left: 20px; }
+#howto li { margin-bottom: 6px; }
+#howto p { color: var(--muted); font-size: 14px; margin: 6px 0; }

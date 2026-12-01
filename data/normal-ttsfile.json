@@ -1,0 +1,173 @@
+{
+ "turns": [
+  {
+   "id": 2,
+   "text": "Hi, I'd like to book an AC tune-up, please.",
+   "reply": "Sure, we can do a test booking for an AC tune-up, which is 60 minutes and $89; no real appointment or payment will be made. What’s your full name?",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 708,
+   "stt": 718,
+   "agent": 2469,
+   "tts": 2686,
+   "total": 6882,
+   "conf": 1,
+   "minConf": 1
+  },
+  {
+   "id": 3,
+   "text": "Daniel Brooks",
+   "reply": "I have Daniel Brooks: D-A-N-I-E-L, B-R-O-O-K-S. Is that correct?",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 655,
+   "stt": 667,
+   "agent": 2375,
+   "tts": 1773,
+   "total": 5545,
+   "conf": 1,
+   "minConf": 1
+  },
+  {
+   "id": 4,
+   "text": "Yes, that's right.",
+   "reply": "Thanks, Daniel. What’s the best phone number for the test booking?",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 707,
+   "stt": 516,
+   "agent": 1856,
+   "tts": 1374,
+   "total": 4678,
+   "conf": 1,
+   "minConf": 1
+  },
+  {
+   "id": 5,
+   "text": "It's 512-555-0147.",
+   "reply": "Thanks. What’s the service address?",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 767,
+   "stt": 766,
+   "agent": 1695,
+   "tts": 1284,
+   "total": 4666,
+   "conf": 1,
+   "minConf": 0.999
+  },
+  {
+   "id": 6,
+   "text": "4417 Maple Ridge Drive, Austin, Texas.",
+   "reply": "What day Monday through Saturday would you prefer?",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 679,
+   "stt": 836,
+   "agent": 2123,
+   "tts": 1186,
+   "total": 4998,
+   "conf": 1,
+   "minConf": 0.997
+  },
+  {
+   "id": 7,
+   "text": "Thursday morning works best.",
+   "reply": "For this test booking: Daniel Brooks, 512-555-0147, 4417 Maple Ridge Drive, Austin, Texas; AC tune-up, $89, 60 minutes; preferred day Thursday, morning (8 AM to 12 PM). No real appointment or payment will be made. Shall I confirm?",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 701,
+   "stt": 469,
+   "agent": 1903,
+   "tts": 4858,
+   "total": 7957,
+   "conf": 1,
+   "minConf": 1
+  },
+  {
+   "id": 8,
+   "text": "Yes, please confirm it.",
+   "reply": "Your test booking is confirmed. Reference: RH-4827. No real appointment or payment was created.",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 716,
+   "stt": 800,
+   "agent": 1738,
+   "tts": 2331,
+   "total": 5772,
+   "conf": 1,
+   "minConf": 1
+  }
+ ],
+ "events": [
+  {
+   "type": "caller",
+   "slot": "service",
+   "file": "98aeedf55d.mp3",
+   "script": "Hi, I'd like to book an AC tune-up, please.",
+   "t": 23803.5
+  },
+  {
+   "type": "caller",
+   "slot": "name",
+   "file": "f97c169180.mp3",
+   "script": "Daniel Brooks.",
+   "t": 47497.90000009537
+  },
+  {
+   "type": "caller",
+   "slot": "nameconfirm",
+   "file": "13e4592f2a.mp3",
+   "script": "Yes, that's right.",
+   "t": 62704.90000009537
+  },
+  {
+   "type": "caller",
+   "slot": "phone",
+   "file": "e8c08692b5.mp3",
+   "script": "It's five one two, five five five, zero one four seven.",
+   "t": 74172.19999980927
+  },
+  {
+   "type": "caller",
+   "slot": "address",
+   "file": "ff1eba7d51.mp3",
+   "script": "Forty-four seventeen Maple Ridge Drive, Austin, Texas.",
+   "t": 89590.19999980927
+  },
+  {
+   "type": "caller",
+   "slot": "time",
+   "file": "6a1f6e5c25.mp3",
+   "script": "Thursday morning works best.",
+   "t": 105045.80000019073
+  },
+  {
+   "type": "caller",
+   "slot": "confirm",
+   "file": "f169b9e407.mp3",
+   "script": "Yes, please confirm it.",
+   "t": 140727.90000009537
+  }
+ ],
+ "cfg": {
+  "sttMode": "ctx",
+  "ttsMode": "file",
+  "endpointMs": 700,
+  "bargeMs": 200,
+  "prerollMs": 300,
+  "test": "normal"
+ },
+ "wall_s": 170.6,
+ "sync": {
+  "flash_on": 2.88,
+  "beep_on": 0.5370416666666666
+ }
+}

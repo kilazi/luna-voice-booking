@@ -1,0 +1,201 @@
+{
+ "turns": [
+  {
+   "id": 2,
+   "text": "I'd like an electrical safety inspection.",
+   "reply": "I’ve noted the Test booking for an electrical safety inspection, which takes 2 hours and costs $199; no real appointment or payment will be made. What’s your full name?",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 607,
+   "stt": 691,
+   "agent": 1650,
+   "tts": 666,
+   "total": 3799,
+   "conf": 1,
+   "minConf": 1
+  },
+  {
+   "id": 3,
+   "text": "Marcus Hale.",
+   "reply": "I have Marcus Hale: M-A-R-C-U-S, H-A-L-E. Is that spelling correct?",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 732,
+   "stt": 645,
+   "agent": 2206,
+   "tts": 602,
+   "total": 4267,
+   "conf": 0.981,
+   "minConf": 0.96
+  },
+  {
+   "id": 4,
+   "text": "Yes, correct.",
+   "reply": "Thanks, Marcus. What phone number should I include for this Test booking?",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 662,
+   "stt": 683,
+   "agent": 1474,
+   "tts": 817,
+   "total": 3918,
+   "conf": 1,
+   "minConf": 1
+  },
+  {
+   "id": 5,
+   "text": "512-555-0338",
+   "reply": "What service address should I include?",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 706,
+   "stt": 793,
+   "agent": 1807,
+   "tts": 602,
+   "total": 4026,
+   "conf": 1,
+   "minConf": 1
+  },
+  {
+   "id": 6,
+   "text": "910 Willow Creek Road, Austin, Texas.",
+   "reply": "Which day Monday through Saturday would you prefer?",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 716,
+   "stt": 747,
+   "agent": 1550,
+   "tts": 862,
+   "total": 3959,
+   "conf": 1,
+   "minConf": 0.998
+  },
+  {
+   "id": 7,
+   "text": "Saturday morning.",
+   "reply": "Your Test booking details are Marcus Hale, phone 512-555-0338, at 910 Willow Creek Road, Austin, Texas, for an electrical safety inspection ($199, 2 hours), preferred Saturday morning, 8 AM to 12 PM. Shall I confirm?",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 694,
+   "stt": 428,
+   "agent": 2894,
+   "tts": 628,
+   "total": 4799,
+   "conf": 1,
+   "minConf": 1
+  },
+  {
+   "id": 8,
+   "text": "Wait, sorry, can we make it Saturday afternoon instead?",
+   "reply": "Of course, I’ve changed the preferred window to Saturday afternoon, 12 PM to 4 PM. Your Test booking is for Marcus Hale, phone 512-555-0338, at 910 Willow Creek Road, Austin, Texas, for an electrical safety inspection ($199, 2 hours). Shall I confirm?",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 687,
+   "stt": 725,
+   "agent": 1619,
+   "tts": 1365,
+   "total": 4479,
+   "conf": 1,
+   "minConf": 0.996
+  },
+  {
+   "id": 9,
+   "text": "Yes, confirm it. Thanks.",
+   "reply": "Your Test booking is confirmed, reference RH-4827. No real appointment or payment was created.",
+   "greeting": false,
+   "local": false,
+   "superseded": false,
+   "endpoint": 675,
+   "stt": 524,
+   "agent": 1616,
+   "tts": 670,
+   "total": 3525,
+   "conf": 1,
+   "minConf": 1
+  }
+ ],
+ "events": [
+  {
+   "type": "caller",
+   "slot": "service",
+   "file": "26e16ae0cd.mp3",
+   "script": "I'd like an electrical safety inspection.",
+   "t": 21995.39999961853
+  },
+  {
+   "type": "caller",
+   "slot": "name",
+   "file": "802b2d15fa.mp3",
+   "script": "Marcus Hale.",
+   "t": 43768.5
+  },
+  {
+   "type": "caller",
+   "slot": "nameconfirm",
+   "file": "3ee119be5c.mp3",
+   "script": "Yes, correct.",
+   "t": 58952.09999990463
+  },
+  {
+   "type": "caller",
+   "slot": "phone",
+   "file": "1842cbe562.mp3",
+   "script": "Five one two, five five five, zero three three eight.",
+   "t": 73168.09999990463
+  },
+  {
+   "type": "caller",
+   "slot": "address",
+   "file": "05bfd775ed.mp3",
+   "script": "Nine ten Willow Creek Road, Austin, Texas.",
+   "t": 86668.89999961853
+  },
+  {
+   "type": "caller",
+   "slot": "time",
+   "file": "3da5d9f9c7.mp3",
+   "script": "Saturday morning.",
+   "t": 100425.09999990463
+  },
+  {
+   "type": "caller",
+   "slot": "interrupt",
+   "file": "845403050d.mp3",
+   "script": "Wait, sorry, can we make it Saturday afternoon instead?",
+   "t": 108645.59999990463
+  },
+  {
+   "type": "barge-in",
+   "t": 109055.5,
+   "cutMs": 218,
+   "heard": "Your Test booking details are Marcus H"
+  },
+  {
+   "type": "caller",
+   "slot": "confirm",
+   "file": "094548a3f6.mp3",
+   "script": "Yes, confirm it, thanks.",
+   "t": 144000
+  }
+ ],
+ "cfg": {
+  "sttMode": "ctx",
+  "ttsMode": "stream",
+  "endpointMs": 700,
+  "bargeMs": 200,
+  "prerollMs": 300,
+  "test": "interruption"
+ },
+ "wall_s": 163.3,
+ "sync": {
+  "flash_on": 2.92,
+  "beep_on": 0.548375
+ }
+}

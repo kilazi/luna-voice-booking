@@ -29,6 +29,36 @@ AGENT_VOICE = os.environ.get("AGENT_VOICE", "coral")
 WEB_DIR = Path(os.environ.get("WEB_DIR", Path(__file__).resolve().parent.parent / "web"))
 MAX_AUDIO = 4 * 1024 * 1024
 
+# per-IP limits on the OpenAI/agent-backed routes so a public demo cannot drain the key
+RATE_WINDOW_S = 600
+RATE_LIMITS = {"agent": int(os.environ.get("RATE_AGENT", "30")),  # customer turns per 10 min
+               "stt": int(os.environ.get("RATE_STT", "60")),
+               "tts": int(os.environ.get("RATE_TTS", "60"))}
+RATE_EXEMPT = {x.strip() for x in os.environ.get("RATE_EXEMPT", "").split(",") if x.strip()}
+_hits: dict = {}
+
+
+def client_ip(request: web.Request) -> str:
+    # behind the nginx proxy the client address arrives in X-Real-IP
+    return request.headers.get("X-Real-IP") or request.remote or "?"
+
+
+def rate_check(request: web.Request, bucket: str):
+    ip = client_ip(request)
+    if ip in RATE_EXEMPT:
+        return
+    now = time.monotonic()
+    q = [t for t in _hits.get((ip, bucket), []) if now - t < RATE_WINDOW_S]
+    if len(q) >= RATE_LIMITS[bucket]:
+        retry = int(RATE_WINDOW_S - (now - q[0])) + 1
+        raise web.HTTPTooManyRequests(text=f"rate limit: {RATE_LIMITS[bucket]} {bucket} calls per 10 minutes, retry in {retry} s",
+                                      headers={"Retry-After": str(retry)})
+    q.append(now)
+    _hits[(ip, bucket)] = q
+    if len(_hits) > 5000:  # forget idle clients
+        for k in [k for k, v in _hits.items() if not v or now - v[-1] > RATE_WINDOW_S]:
+            _hits.pop(k, None)
+
 TTS_STYLE = ("Friendly, efficient phone receptionist for a home-services company. "
              "Natural pace, clear diction. Read letters of spelled names one by one.")
 
@@ -113,6 +143,7 @@ class Mcp:
 
 
 async def stt(request: web.Request):
+    rate_check(request, "stt")
     data = await request.read()
     if not data or len(data) > MAX_AUDIO:
         raise web.HTTPBadRequest(text="audio missing or too large")
@@ -147,6 +178,7 @@ async def stt(request: web.Request):
 
 
 async def agent(request: web.Request):
+    rate_check(request, "agent")
     body = await request.json()
     session = str(body.get("session") or "")[:64] or str(uuid.uuid4())
     text = str(body.get("text") or "").strip()[:1000]
@@ -159,6 +191,7 @@ async def agent(request: web.Request):
 
 
 async def tts(request: web.Request):
+    rate_check(request, "tts")
     body = await request.json()
     text = str(body.get("text") or "").strip()[:1500]
     mode = body.get("mode", "file")

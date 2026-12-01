@@ -72,6 +72,8 @@ def video(tag):
 def convo(d):
     out = []
     for t in d["turns"]:
+        if t.get("superseded"):
+            continue  # half-turn held back and merged into the next one (shown there in full)
         if t.get("text"):
             out.append(f"<li class='c'>{html.escape(t['text'])}</li>")
         if t.get("reply"):
@@ -112,12 +114,13 @@ def main():
         p, c = nt["summary"]["plain"], nt["summary"]["ctx"]
         fix_rows = (f"<tr><td>Bare-name answers returned in a non-Latin script<br><small>12 names × 2 voices × 5 tries</small></td>"
                     f"<td><b>{p['non_latin']}/{p['n']}</b> ({100 * p['non_latin'] / p['n']:.0f}%)</td><td><b>{c['non_latin']}/{c['n']}</b> ({100 * c['non_latin'] / c['n']:.0f}%)</td></tr>"
-                    f"<tr><td>STT time, median / p90</td><td>{p['stt_median_ms']:.0f} / {p['stt_p90_ms']:.0f} ms</td><td>{c['stt_median_ms']:.0f} / {c['stt_p90_ms']:.0f} ms</td></tr>")
+                    f"<tr><td>STT time, median / p90</td><td>{int(p['stt_median_ms'] + .5)} / {int(p['stt_p90_ms'] + .5)} ms</td><td>{int(c['stt_median_ms'] + .5)} / {int(c['stt_p90_ms'] + .5)} ms</td></tr>")
         nl = re.compile("[^\\u0000-\\u024F\\u1E00-\\u1EFF\\u2000-\\u206F\\s]")
         ex, seen_names = [], set()
         for x in nt["rows"]:
             bad = [y for y in x["plain"]["seen"] if nl.search(y)]
-            if bad and x["name"] not in seen_names:
+            fixed = x["ctx"]["seen"][-1].rstrip(".").lower() == x["name"].lower()
+            if bad and fixed and x["name"] not in seen_names:
                 seen_names.add(x["name"])
                 ex.append(f"{html.escape(x['name'])}: {html.escape(bad[0])} → {html.escape(x['ctx']['seen'][-1])}")
         fix_rows += "<tr><td>Examples (plain → with context)</td><td colspan=2>" + "<br>".join(ex[:8]) + "</td></tr>"
@@ -148,7 +151,8 @@ Every recording below is the real pipeline running in headless Chromium; only th
 
 <section id="fix"><h2>The fix: names coming back in the wrong alphabet</h2>
 <p>{NOTES.get('fix', '')}</p>
-<div class="scroll"><table><tr><th></th><th>Before (plain STT)</th><th>After (question as context + script guard)</th></tr>{fix_rows}</table></div>
+<div class="scroll"><table><tr><th></th><th>Before (plain STT)</th><th>After (agent's question as STT context prompt)</th></tr>{fix_rows}</table></div>
+<p class="muted">The trial measures the context prompt alone; the app also refuses any transcript still in a non-Latin script and asks the caller to repeat, as a backstop. The metric is script only: spelling variants such as Rahman/Raman or Wei Zhang/Wei John are normal ear ambiguity and are handled by the agent spelling the name back and the caller correcting it (see the corrected-name test).</p>
 <div class="pair"><div><h3>Before</h3>{video('normal-before') if before else ''}<p>{NOTES.get('fix_before', '')}</p></div>
 <div><h3>After</h3>{video('normal-after') if fixafter else ''}<p>{NOTES.get('fix_after', '')}</p></div></div>
 </section>

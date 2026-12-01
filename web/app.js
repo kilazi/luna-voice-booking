@@ -214,7 +214,7 @@ async function handleUtterance(frames, speechEnd, endpointAt) {
       sttUrl += '?prompt=' + encodeURIComponent('Phone call to Ringhand Home Services, a US home-services company. The agent just asked: ' + lastQ);
     }
     const r = await fetch(sttUrl, { method: 'POST', body: wav });
-    if (!r.ok) throw new Error('stt ' + r.status);
+    if (!r.ok) throw new Error(r.status === 429 ? (await r.text()) : 'stt ' + r.status);
     const sttRes = await r.json();
     turn.stt = Math.round(now() - t0);
     turn.text = sttRes.text; turn.conf = sttRes.conf; turn.minConf = sttRes.min_conf;
@@ -304,7 +304,7 @@ function speak(text, turn) {
         method: 'POST', signal: ac.signal, headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ text, mode: CFG.ttsMode }),
       });
-      if (!res.ok) throw new Error('tts ' + res.status);
+      if (!res.ok) throw new Error(res.status === 429 ? (await res.text()) : 'tts ' + res.status);
       if (CFG.ttsMode === 'file') {
         const ab = await res.arrayBuffer();
         const buf = await ctx.decodeAudioData(ab);
@@ -369,6 +369,7 @@ async function greet() {
 }
 
 LV.start = async function (useMic = true, opts = {}) {
+  const howto = $('#howto'); if (howto) howto.remove();
   await initAudio(useMic);
   setState('listening');
   addNote(`Session started · STT ${CFG.sttMode === 'ctx' ? 'with question context (fix on)' : 'plain (baseline)'} · TTS ${CFG.ttsMode === 'stream' ? 'streamed' : 'whole file'} · endpoint ${CFG.endpointMs} ms`);
