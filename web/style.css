@@ -60,3 +60,5 @@ footer a { color: var(--accent); }
 #howto ol { margin: 0 0 10px; padding-left: 20px; }
 #howto li { margin-bottom: 6px; }
 #howto p { color: var(--muted); font-size: 14px; margin: 6px 0; }
+#transcript:has(#howto) { height: auto; min-height: 0; }
+#howto a { color: var(--accent); }
