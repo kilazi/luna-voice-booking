@@ -25,7 +25,7 @@ def pct(v, p):
 
 
 def s(ms):
-    return "-" if ms is None else f"{ms / 1000:.2f} s"
+    return "-" if ms is None else f"{int(ms / 10 + 0.5) / 100:.2f} s"  # round half up, same as the README
 
 
 def load(tag):
